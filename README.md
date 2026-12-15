@@ -21,9 +21,11 @@ And I have a soft spot for PowerShell.
 
 ### 🖥️ Systems & Automation
 
+[NuevoPC](powershell/nuevopc/README.md) — How I used batch files and PowerShell to set up Windows PCs and record each computer and monitor in the asset inventory.
+
 In 2019 I was updating shared .NET libraries across several IIS servers. After each deployment I wanted to see at a glance which machines still had the wrong version.
 
-I wrote [these PowerShell scripts](powershell/gac-deployment/README.md) to deploy the libraries, check the installed versions and flag the machines that needed a closer look. [Español](powershell/gac-deployment/README.es.md)
+I wrote [these PowerShell scripts](powershell/gac-deployment/README.md) to deploy the libraries, check the installed versions and flag the machines that needed a closer look. [Español](powershell/gac-deployment/guia.es.md)
 
 `Windows Server` `IIS` `PowerShell` `Bash`
 

@@ -1,6 +1,6 @@
 # GAC deployment · 2019
 
-[Español](README.es.md) · [PowerShell scripts](../README.md)
+[Español](guia.es.md) · [PowerShell scripts](../README.md)
 
 In 2019 I needed to update shared .NET Framework libraries across multiple IIS servers and check which machines had the expected file version. I automated the work in PowerShell so that I could review the exceptions afterwards.
 
