@@ -43,10 +43,7 @@ START /B /WAIT powershell.exe -executionpolicy bypass -file .\onedrive.ps1
 REM reg delete HKCU\Software\Microsoft\OneDrive /v SilentBusinessConfigCompleted /f
 reg add HKLM\SOFTWARE\Policies\Microsoft\OneDrive /v SilentAccountConfig /t REG_DWORD /d 0x1 /f
 
-REM Creando un admin local en el equipo...
-START /B /WAIT powershell.exe -executionpolicy bypass -file .\adminlocal.ps1
-
 REM Inventariando equipo...
 START /B /WAIT powershell.exe -executionpolicy bypass -file .\inventario.ps1
 
-REM Recuerda instalar Supremo y antivirus.
+REM Recuerda instalar la herramienta de control remoto y el antivirus.

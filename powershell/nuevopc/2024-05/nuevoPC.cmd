@@ -8,11 +8,8 @@ IF %ERRORLEVEL% EQU 0 (
   EXIT /B 1
 )
 
-echo Creando un admin local en el equipo...
-START /B /WAIT powershell.exe -executionpolicy bypass -file .\Scripts\adminlocal.ps1
-
 echo Inventariando equipo...
-START /B /WAIT powershell.exe -executionpolicy bypass -file .\inventario_online.ps1
+START /B /WAIT powershell.exe -executionpolicy bypass -file .\Scripts\inventario.ps1
 
 echo Estableciendo tema corporativo...
 :: Imagen bloqueo pantalla
@@ -40,4 +37,4 @@ START /B /WAIT powershell.exe -executionpolicy bypass -file .\Scripts\install_pa
 
 GPUPDATE /FORCE
 
-echo Recuerda instalar Supremo y antivirus.
+echo Recuerda instalar la herramienta de control remoto y el antivirus.
