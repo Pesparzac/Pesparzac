@@ -31,9 +31,11 @@ PowerShell and Bash scripts developed over the years to automate repetitive task
 
 ### ☁️ Microsoft 365 & Identity
 
-Tools, integrations and practical solutions for managing Microsoft 365 environments, identities and corporate services.
+[Microsoft 365 user offboarding](powershell/m365-offboarding/README.md) · [Español](powershell/m365-offboarding/guia.es.md) — How I adapted an existing PowerShell script to block sign-in, remove licences and handle the mailbox when someone left.
 
-`Microsoft Graph` `Entra ID` `Exchange Online` `SharePoint` `Power Automate`
+[Microsoft 365 audit and investigation](powershell/m365-audit/README.md) · [Español](powershell/m365-audit/guia.es.md) — How I used Purview and Microsoft Graph to review SharePoint file activity and investigate events around an MFA prompt.
+
+`Microsoft Graph` `Entra ID` `Exchange Online` `SharePoint` `Microsoft Purview` `Power Automate`
 
 ### 🧠 Applied AI
 
