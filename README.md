@@ -21,6 +21,8 @@ And I have a soft spot for PowerShell.
 
 ### 🖥️ Systems & Automation
 
+PowerShell and Bash scripts developed over the years to automate repetitive tasks, simplify administration and improve reliability.
+
 [NuevoPC](powershell/nuevopc/README.md) — A PC with two monitors meant three entries in the asset register. NuevoPC handled the paperwork as well as the Windows setup.
 
 [GAC Deployment 2019](powershell/gac-deployment/README.md) — Updating shared .NET Framework libraries one IIS node at a time kept the applications available while I checked each version. [Español](powershell/gac-deployment/guia.es.md)
@@ -28,6 +30,8 @@ And I have a soft spot for PowerShell.
 `Windows Server` `IIS` `PowerShell` `Bash` `Endpoint Management`
 
 ### ☁️ Microsoft 365 & Identity
+
+PowerShell scripts for managing access to Microsoft 365 and piecing together what happened from sign-in records and audit logs.
 
 [Microsoft 365 user offboarding](powershell/m365-offboarding/README.md) · [Español](powershell/m365-offboarding/guia.es.md) — Two routines for blocking sign-in and reclaiming licences, one for reported departures and the other for accounts flagged for inactivity.
 
@@ -37,6 +41,8 @@ And I have a soft spot for PowerShell.
 
 ### 🧠 Applied AI
 
+Experiments and reusable solutions exploring how generative AI can support business processes, knowledge management and software development.
+
 - [Development protocols](docs/llm-protocols/) — How I decide what goes into a release, when an agent must stop and who can give it the go-ahead.
 - [WordPress applications](docs/llm-protocols/ai-assisted-development/#wordpress-applications) — From an HTML prototype to a plugin that enforces permissions on the server.
 - [Skill creation and review](docs/llm-protocols/skill-creation/en.md) · [Español](docs/llm-protocols/skill-creation/es.md) — Does the skill still work outside the conversation where I wrote it?
@@ -45,6 +51,8 @@ And I have a soft spot for PowerShell.
 `AI Skills` `LLMs` `API Integration` `Workflow Automation`
 
 ### 🛠️ Tools & Utilities
+
+Small applications, spreadsheets and miscellaneous utilities that make everyday work a little easier.
 
 - [Vivero](https://github.com/Pesparzac/Vivero) — I use this personal project tracker to turn ideas into tasks and keep research and notes with each project. [HTML mock-up](https://github.com/Pesparzac/Vivero/blob/main/mockup/index.html) · [Español](https://github.com/Pesparzac/Vivero/blob/main/docs/manual-usuario.md)
 
