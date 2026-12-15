@@ -2,11 +2,11 @@
 
 [Español](guia.es.md) · [PowerShell scripts](../README.md)
 
-I had two reasons to run a Microsoft 365 offboarding script. Sometimes I knew someone was leaving because the departure had been reported to IT. Other times I had a list of accounts flagged for inactivity. In both cases my priorities were to block sign-in and reclaim the licences.
+Sometimes IT received a departure notice. Other times I had a list of accounts flagged for inactivity. Either way, my first priorities were to block sign-in and reclaim the licences.
 
 ## Context
 
-I started with a copy of the [AdminDroid Team's PowerShell script](https://github.com/admindroid-community/powershell-scripts/blob/master/Automate%20M365%20User%20Offboarding/M365UserOffBoarding.ps1) in 2024. It offered a choice of actions. I adapted it into two routines so I could run a predefined set of steps for one account or a whole list.
+I started with a copy of the [AdminDroid Team's PowerShell script](https://github.com/admindroid-community/powershell-scripts/blob/master/Automate%20M365%20User%20Offboarding/M365UserOffBoarding.ps1) in 2024. I grouped the available actions into two routines to save selecting them each time. Each could process a single account or a whole list.
 
 | Routine | Input | What was different |
 | --- | --- | --- |
@@ -27,4 +27,4 @@ A failed conversion was recorded separately. I still wanted the script to attemp
 - Verify the account and licence state afterwards. A completed loop tells me very little about which changes actually took effect.
 - Test each routine against a small set of known memberships. In the Soft copy I reviewed, the group and directory role functions expected a membership list that the script never loaded. An empty result could easily look like a successful check.
 
-**Before running.** Both scripts make live changes without a preview. Soft leaves group membership and directory roles unevaluated. It can still remove group ownership and application assignments.
+**Before running.** Both scripts make live changes without a preview. Soft skips the checks for group membership and directory roles. It can still remove group ownership and application assignments.
