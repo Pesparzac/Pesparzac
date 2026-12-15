@@ -1,7 +1,7 @@
 # Agent skills
 
-I wanted a consistent way to review automations before deciding whether to use them. A script might give the right answer for a typical input and still fail on an empty list.
+A script can give the right answer every time you try it. Then someone passes it an empty list.
 
-[AutoVal](autoval/) shows how I turned that review into a reusable skill. The [worked example](autoval/README.md#your-first-review) starts with two lines of Python. The [review criteria](autoval/references/ins-ejes.md) show how I apply the same approach to larger projects.
+[AutoVal](autoval/) is the skill I built to spot cases like this before running an automation. The [worked example](autoval/README.md#your-first-review) starts with two lines of Python. The [review criteria](autoval/references/ins-ejes.md) cover larger projects too.
 
-My [guide to creating skills](../docs/llm-protocols/skill-creation/en.md) explains how I separate the instructions, reference material and executable code. [Español](../docs/llm-protocols/skill-creation/es.md)
+My [guide to creating skills](../docs/llm-protocols/skill-creation/en.md) explains how to organise the instructions, reference material and executable code. [Español](../docs/llm-protocols/skill-creation/es.md)
