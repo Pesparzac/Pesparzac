@@ -8,12 +8,12 @@ I wrote NuevoPC to bring those tasks together. A batch file ran the steps in ord
 
 ## Context
 
-Until 2024 I was the organisation's only IT person. Its staff work across many locations, so each new PC had to arrive ready to use, configured like the rest and already recorded in the inventory. My first approach was a hardware standardisation policy, with specific laptop models and predefined images. That wasn't possible because demand varies too much under the organisation's business model, so I moved to a list of approved hardware based on a set of requirements, regardless of brand or model, and to setting up each PC with a script.
+Until 2024 I was the organisation's only IT person. Its staff work across many locations, so each new PC had to arrive ready to use, configured like the rest and already recorded in the inventory. I'd planned to standardise on a few laptop models with a ready-made image for each. Demand varied too much for that to work. Instead, I set minimum requirements for the hardware and used a script to standardise the setup.
 
 ## Process
 
 1. **Preparation.** I set up each PC at the local office, running NuevoPC from a USB drive.
-2. **Inventory.** While the script ran, I entered the asset labels and the destination when it asked for them.
+2. **Inventory.** I entered the asset labels and destination when prompted.
 3. **Manual steps.** The remote support tool and the antivirus were installed by hand at the end.
 4. **Shipping.** The PC went to its location by courier. Later I added a welcome letter with simple instructions for the first start-up.
 
@@ -21,7 +21,7 @@ Until 2024 I was the organisation's only IT person. Its staff work across many l
 
 The [main batch file](2024-05/nuevoPC.cmd) is the best place to start. It checks for administrator privileges, calls the inventory script, applies desktop settings and policies, removes unwanted software and installs applications with Chocolatey. It ends with a policy refresh and a reminder of the work still to do by hand.
 
-The inventory was the part where the technician and the script shared the work. Windows could supply the hardware details. The technician knew which asset label was on each device and where it was going.
+Windows could supply the hardware details. The technician knew which asset label was on each device and where it was going.
 
 | Task | Where to look |
 | --- | --- |
@@ -33,7 +33,7 @@ The inventory was the part where the technician and the script shared the work. 
 
 NuevoPC is still in use and a colleague now maintains it. These changes are not part of this snapshot.
 
-- **From a batch file to PowerShell modules.** Later, the batch file gave way to a PowerShell script with configuration files and logs. The current version runs its phases from separate modules, with settings kept in one configuration file per organisation.
+- **From a batch file to PowerShell modules.** A PowerShell script now runs each stage as a separate module, logs the results and reads the settings from a configuration file for each organisation.
 - **Checks before touching a PC.** A prerequisite script parses every script and loads every module before a deployment starts. Deployments can run unattended and resume after an interruption.
 - **WinGet instead of Chocolatey** for installing applications.
 - **Security.** I configured Windows LAPS through local policy, with Microsoft Entra ID as the backup destination. The current version also turns on BitLocker with the recovery key stored in Entra ID and applies a local security baseline. Secrets are kept in a separate file, and a check confirms that the package contains none before it is shared.
