@@ -48,6 +48,8 @@ My work here ranges from provisioning user accounts to connecting Microsoft 365 
 
 Sometimes a spreadsheet, a macro or a small web page is enough to solve the problem. This is where I collect those projects.
 
+- [Vivero](https://github.com/Pesparzac/Vivero) — I use this personal project tracker to turn ideas into tasks and keep research and notes with each project. [HTML mock-up](https://github.com/Pesparzac/Vivero/blob/main/mockup/index.html) · [Español](https://github.com/Pesparzac/Vivero/blob/main/docs/manual-usuario.md)
+
 `Excel` `VBA` `JavaScript` `HTML`
 
 ## About these projects
