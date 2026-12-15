@@ -2,11 +2,11 @@
 
 [Version 1.0.0 · Public edition](CHANGELOG.md)
 
-I built AutoVal to answer a question I face when reviewing an automation. Can I tell from the code, formulas or workflow definition where its behaviour differs from what was requested, without running it?
+I built AutoVal to compare an automation with what I asked it to do. It reads the code, formulae or workflow definition without running the automation.
 
-The report cites specific lines, cells or workflow steps and lists recommended fixes in priority order. Reports are written in Spanish. The [skill instructions](SKILL.md) define the eight review areas and how the findings determine the overall verdict.
+The report is in Spanish. It points to the relevant lines, cells or workflow steps and lists suggested fixes in priority order. The [skill instructions](SKILL.md) explain how the findings determine the overall verdict.
 
-AutoVal supports scripts, VBA macros, spreadsheets, AI skills, no-code workflows, and WordPress plugins and themes. For proprietary or protected files, provide a readable export of the code or formulas.
+AutoVal supports scripts, VBA macros, spreadsheets, AI skills, no-code workflows, and WordPress plugins and themes. For proprietary or protected files, provide a readable export of the code or formulae.
 
 ## Your first review
 
