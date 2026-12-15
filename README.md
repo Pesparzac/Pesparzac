@@ -17,38 +17,38 @@ I've always enjoyed figuring out how things work and how to make them work bette
 
 And I have a soft spot for PowerShell.
 
-## Selected work
+## What you'll find here
 
 ### 🖥️ Systems & Automation
 
-A collection of scripts dating back to my days as a systems administrator, together with more recent work on endpoint management.
+PowerShell and Bash scripts developed over the years to automate repetitive tasks, simplify administration and improve reliability.
 
 [NuevoPC](powershell/nuevopc/README.md) — How I used batch files and PowerShell to set up Windows PCs and record each computer and monitor in the asset inventory.
 
 [GAC Deployment 2019](powershell/gac-deployment/README.md) — How I used PowerShell to update shared .NET Framework libraries across IIS servers and verify each installed version while keeping the applications available. [Español](powershell/gac-deployment/guia.es.md)
 
-`Windows Server` `IIS` `PowerShell` `Bash`
+`Windows Server` `IIS` `PowerShell` `Bash` `Endpoint Management`
 
 ### ☁️ Microsoft 365 & Identity
 
-My work here ranges from provisioning user accounts to connecting Microsoft 365 with IT service management workflows.
+Tools, integrations and practical solutions for managing Microsoft 365 environments, identities and corporate services.
 
 `Microsoft Graph` `Entra ID` `Exchange Online` `SharePoint` `Power Automate`
 
 ### 🧠 Applied AI
 
-AI skills, assistants and development workflows, including some of my experiments with AI-assisted software development.
+Experiments and reusable solutions exploring how generative AI can support business processes, knowledge management and software development.
 
 - [Development protocols](docs/llm-protocols/) — How I decide what goes into a release, when an agent must stop and who can authorise it to resume.
 - [WordPress applications](docs/llm-protocols/ai-assisted-development/#wordpress-applications) — How I take a browser prototype through to a plugin that checks permissions on the server.
 - [Skill creation and review](docs/llm-protocols/skill-creation/en.md) · [Español](docs/llm-protocols/skill-creation/es.md) — How I check whether a skill will work outside the conversation where I wrote it.
 - [AutoVal](skills/autoval/) — How I check whether an automation does what its author intended without running it. The [worked example](skills/autoval/README.md#your-first-review) shows what happens when a script receives an empty list.
 
-`AI Skills` `LLMs` `API Integration`
+`AI Skills` `LLMs` `API Integration` `Workflow Automation`
 
 ### 🛠️ Tools & Utilities
 
-Sometimes a spreadsheet, a macro or a small web page is enough to solve the problem. This is where I collect those projects.
+Small applications, spreadsheets and miscellaneous utilities that make everyday work a little easier.
 
 - [Vivero](https://github.com/Pesparzac/Vivero) — I use this personal project tracker to turn ideas into tasks and keep research and notes with each project. [HTML mock-up](https://github.com/Pesparzac/Vivero/blob/main/mockup/index.html) · [Español](https://github.com/Pesparzac/Vivero/blob/main/docs/manual-usuario.md)
 
