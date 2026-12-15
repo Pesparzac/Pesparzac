@@ -21,11 +21,11 @@ And I have a soft spot for PowerShell.
 
 ### 🖥️ Systems & Automation
 
+A collection of scripts dating back to my days as a systems administrator, together with more recent work on endpoint management.
+
 [NuevoPC](powershell/nuevopc/README.md) — How I used batch files and PowerShell to set up Windows PCs and record each computer and monitor in the asset inventory.
 
-In 2019 I was updating shared .NET libraries across several IIS servers. After each deployment I wanted to see at a glance which machines still had the wrong version.
-
-I wrote [these PowerShell scripts](powershell/gac-deployment/README.md) to deploy the libraries, check the installed versions and flag the machines that needed a closer look. [Español](powershell/gac-deployment/guia.es.md)
+[GAC Deployment 2019](powershell/gac-deployment/README.md) — How I used PowerShell to update shared .NET Framework libraries across IIS servers and verify each installed version while keeping the applications available. [Español](powershell/gac-deployment/guia.es.md)
 
 `Windows Server` `IIS` `PowerShell` `Bash`
 
@@ -36,6 +36,8 @@ My work here ranges from provisioning user accounts to connecting Microsoft 365 
 `Microsoft Graph` `Entra ID` `Exchange Online` `SharePoint` `Power Automate`
 
 ### 🧠 Applied AI
+
+AI skills, assistants and development workflows, including some of my experiments with AI-assisted software development.
 
 - [Development protocols](docs/llm-protocols/) — How I decide what goes into a release, when an agent must stop and who can authorise it to resume.
 - [WordPress applications](docs/llm-protocols/ai-assisted-development/#wordpress-applications) — How I take a browser prototype through to a plugin that checks permissions on the server.
