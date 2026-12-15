@@ -2,9 +2,9 @@
 
 [Español](guia.es.md) · [PowerShell scripts](../README.md)
 
-I wrote these PowerShell queries while investigating incidents. For SharePoint I had a site URL and wanted to see what had happened to the files. For MFA the starting point was a time. I wanted to see which sign-ins and directory changes were recorded around it.
+These PowerShell queries grew out of two incident investigations. In one, I had a SharePoint site URL and needed to trace what had happened to the files. In the other, my starting point was the time of an MFA prompt.
 
-Both examples use the Microsoft Purview unified audit log through Exchange Online PowerShell. The second also queries Microsoft Graph. The examples below use fictitious inputs. I've left out the incident records and exports.
+Both examples use the Microsoft Purview unified audit log through Exchange Online PowerShell. The second also queries Microsoft Graph. I've used fictitious inputs here and left out the incident records and exports.
 
 ## SharePoint file activity
 
@@ -31,7 +31,7 @@ I started with Entra sign-ins and directory audits, then added the unified audit
     -TimeZoneId 'Europe/Madrid' -WindowMinutes 30 -ExportCsv
 ```
 
-I start with the full window. `-OnlySms` looks for words such as “phone” and “MFA”. A match alone cannot establish that an SMS was sent. For directory events the user column identifies the initiator, who may be different from the person affected. Check the source warnings before interpreting an empty result.
+Review the full time window before applying any filters. `-OnlySms` looks for words such as “phone” and “MFA”. A match alone cannot establish that an SMS was sent. For directory events, the user column identifies the initiator, who may be different from the person affected. Check the source warnings before interpreting an empty result.
 
 ## Running the examples
 
