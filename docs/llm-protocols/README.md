@@ -1,8 +1,8 @@
 # LLM protocols
 
-These are the protocols I use to give AI agents a clear task, define which decisions need human approval and check the results. They cover three areas of my work — creating reusable agent skills, managing software releases and building applications on WordPress.
+I use these protocols to tell AI agents what to do, when to ask for approval and how to check their work.
 
-Each guide is available in English and Spanish. Choose the guide that matches the decision you need to make, then give the agent that file and the relevant project materials.
+Each guide is available in English and Spanish. Give the agent the guide for your task along with the relevant project files.
 
 ## Agent skills
 
@@ -16,14 +16,14 @@ A useful first check is whether the agent can distinguish a request the skill sh
 
 ## Product specifications and release planning
 
-These two manuals work together across technology stacks. Start with the specification to decide what belongs in the release. Once the scope is approved, use the planning manual to turn it into work the agent can carry out and verify.
+Start with the specification to decide what belongs in the release. Once the scope is approved, use the planning manual to turn it into work the agent can carry out and verify.
 
 | Protocol | What it covers | Version | Read |
 | --- | --- | --- | --- |
 | **Product specification and evolution** | Backlog intake, duplicate detection, size, risk, priority, scope exclusions and acceptance criteria | 1.1 | [English](ai-assisted-development/product-specification/en.md) · [Spanish](ai-assisted-development/product-specification/es.md) |
 | **Development planning** | Work blocks, time and credit estimates, approval, blockers, test checkpoints, rollback and release closure | 1.2 | [English](ai-assisted-development/development-planning/en.md) · [Spanish](ai-assisted-development/development-planning/es.md) |
 
-The specification template links each change to a backlog ID. The plan carries those IDs into implementation so the release note can show what shipped, what changed and what remains open.
+The specification template links each change to a backlog ID. The plan carries those IDs into implementation so the release notes can show what shipped, what changed and what remains open.
 
 ## WordPress applications
 
